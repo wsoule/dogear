@@ -25,7 +25,7 @@ runs:
     # .prototools (bun runtime, pnpm package manager, node, moon, gh). The
     # action's own cache layer covers ~/.proto between runs.
     - name: Install proto and moon
-      uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
+      uses: moonrepo/setup-toolchain@c4aa12fe097d6e6170213db1e7dbe63ab1e23955 # v0.6.6
       with:
         auto-install: true
         cache: true
